@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: redline-racing
+    runtime: static
+    branch: main
+    buildCommand: "echo Static game ready"
+    staticPublishPath: .
